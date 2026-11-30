@@ -1,0 +1,16 @@
+{
+  "name": "neighborhood-board-server",
+  "version": "1.0.0",
+  "description": "Сервер для дошки сусідських оголошень",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs"
+}
